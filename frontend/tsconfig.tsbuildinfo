@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/utils.ts","./src/components/clusteringtab.tsx","./src/components/customerstab.tsx","./src/components/kpicard.tsx","./src/components/overviewtab.tsx","./src/components/rfmtab.tsx","./src/components/sidebar.tsx","./src/components/uploadmodal.tsx"],"version":"5.9.3"}
