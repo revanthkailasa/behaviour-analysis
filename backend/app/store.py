@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import os
+import tempfile
 import uuid
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
@@ -19,7 +21,11 @@ from .schemas import AnalysisOptions, ColumnMapping, DatasetSummary
 
 ROOT_DIR = Path(__file__).resolve().parent.parent.parent
 SAMPLE_DIR = ROOT_DIR / "sample_data"
-UPLOAD_DIR = ROOT_DIR / "backend" / "uploads"
+UPLOAD_DIR = (
+    Path(tempfile.gettempdir()) / "customer-behaviour-analysis" / "uploads"
+    if os.environ.get("VERCEL") == "1"
+    else ROOT_DIR / "backend" / "uploads"
+)
 UPLOAD_DIR.mkdir(parents=True, exist_ok=True)
 
 
